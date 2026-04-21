@@ -1,0 +1,9 @@
+{
+  "name": "advanced-todo-app",
+  "version": "1.0.0",
+  "description": "A simple to-do application",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "private": true
+}
